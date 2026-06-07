@@ -1,315 +1,163 @@
-🔧 Maintenance Wizard AI
+# 🔧 Maintenance Wizard AI
+
+AI-powered predictive maintenance assistant built using Multi-Agent AI, Retrieval-Augmented Generation (RAG), predictive analytics, and Streamlit.
+
+## 🚀 Live Demo
+
+https://maintenance-wizard-ai.streamlit.app/
+
+## 📌 Overview
+
+Maintenance Wizard AI helps maintenance teams identify equipment issues, predict failures, retrieve relevant SOPs, analyze root causes, estimate Remaining Useful Life (RUL), prioritize maintenance actions, and generate maintenance reports.
+
+The system combines multiple AI agents with RAG-based knowledge retrieval to provide intelligent maintenance recommendations.
 
 ---
 
-🚀 Overview
+## ✨ Features
 
-Maintenance Wizard AI is an AI-powered Predictive Maintenance Assistant designed to help industries identify equipment failures before breakdowns occur.
+### 🔍 Incident Analysis Agent
+Analyzes maintenance issues and classifies equipment problems.
 
-The system uses a Multi-Agent AI Architecture combined with Retrieval-Augmented Generation (RAG) and Predictive Analytics to analyze equipment issues, determine root causes, estimate failure probability, predict Remaining Useful Life (RUL), retrieve maintenance procedures, and generate actionable maintenance recommendations.
+### 🧠 Root Cause Analysis Agent
+Identifies probable root causes and recommended corrective actions.
 
----
+### 📈 Failure Prediction Agent
+Predicts equipment failure probability and severity.
 
-🎯 Problem Statement
+### 📚 RAG-Based SOP Retrieval
+Retrieves relevant maintenance SOPs from the knowledge base.
 
-Industrial equipment failures can lead to:
+### 📖 Similar Historical Cases Agent
+Finds similar maintenance incidents from historical records.
 
-- Unplanned downtime
-- Production losses
-- Increased maintenance costs
-- Safety risks
+### ⏳ Remaining Useful Life (RUL) Prediction
+Estimates equipment lifespan before likely failure.
 
-Traditional maintenance approaches are reactive and often inefficient.
+### 🚨 Smart Alert System
+Generates intelligent maintenance alerts based on risk level.
 
-Maintenance Wizard AI enables proactive maintenance by identifying potential failures early and recommending corrective actions.
+### 🎯 Maintenance Priority Agent
+Assigns maintenance priority levels (P1, P2, P3).
 
----
+### 📊 Equipment Health Dashboard
+Displays equipment health score and operational status.
 
-💡 Solution
-
-The system analyzes equipment issues entered by maintenance engineers and provides:
-
-- Incident Classification
-- Risk Assessment
-- Failure Probability Prediction
-- Remaining Useful Life (RUL)
-- Maintenance Priority Assignment
-- Root Cause Analysis
-- SOP Retrieval using RAG
-- Similar Historical Case Retrieval
-- Smart Maintenance Alerts
-- PDF Report Generation
+### 📄 PDF Report Generation
+Generates downloadable maintenance reports automatically.
 
 ---
 
-🏗️ System Architecture
+## 🏗️ System Architecture
 
 User Input
-
 ↓
-
 Incident Analyzer Agent
-
 ↓
-
-Risk Prediction Agent
-
-↓
-
 Root Cause Agent
-
 ↓
-
+Failure Prediction Agent
+↓
+RAG Knowledge Retrieval
+↓
+Historical Case Retrieval
+↓
 RUL Prediction Agent
-
 ↓
-
 Priority Agent
-
 ↓
-
-RAG SOP Retriever
-
+Alert Generation Agent
 ↓
-
-Historical Case Retriever
-
-↓
-
-Smart Alert Generator
-
-↓
-
-Maintenance Report Generator
+Dashboard + PDF Report
 
 ---
 
-🤖 AI Agents Used
-
-Incident Analyzer Agent
-
-- Understands equipment issues
-- Classifies incidents
-- Determines risk category
-
-Risk Prediction Agent
-
-- Estimates equipment failure probability
-- Assigns severity levels
-
-Root Cause Agent
-
-- Identifies probable root causes
-- Suggests corrective actions
-
-RUL Prediction Agent
-
-- Predicts Remaining Useful Life
-- Estimates maintenance timelines
-
-Priority Agent
-
-- Assigns maintenance priority
-- Supports maintenance scheduling
-
-Similar Case Agent
-
-- Searches historical maintenance records
-- Finds similar incidents
-
-Alert Agent
-
-- Generates intelligent maintenance alerts
-- Supports proactive maintenance decisions
-
----
-
-📚 Retrieval-Augmented Generation (RAG)
-
-The project uses a lightweight RAG system to retrieve maintenance SOPs from equipment manuals.
-
-Benefits:
-
-- Context-aware recommendations
-- SOP-based maintenance guidance
-- Explainable AI outputs
-
----
-
-📊 Features
-
-✅ Incident Analysis
-
-Analyze equipment issues entered by users.
-
-✅ Risk Assessment
-
-Predict failure probability and severity.
-
-✅ Equipment Health Score
-
-Generate equipment health status.
-
-✅ Failure Prediction Gauge
-
-Visual representation of failure risk.
-
-✅ Root Cause Analysis
-
-Identify likely causes of failures.
-
-✅ SOP Retrieval
-
-Retrieve maintenance procedures from manuals.
-
-✅ Similar Historical Cases
-
-Search maintenance history for similar incidents.
-
-✅ Smart Alert System
-
-Generate maintenance alerts based on risk.
-
-✅ Maintenance History Dashboard
-
-Display historical maintenance records.
-
-✅ PDF Report Generation
-
-Export complete maintenance reports.
-
----
-
-🛠️ Technology Stack
-
-Frontend
-
-- Streamlit
-
-Backend
+## 🛠️ Tech Stack
 
 - Python
-
-Data Processing
-
+- Streamlit
 - Pandas
-
-Visualization
-
 - Plotly
-
-AI Components
-
-- Multi-Agent Architecture
-- Predictive Analytics
-- Retrieval-Augmented Generation (RAG)
-
-Reporting
-
 - ReportLab
+- Multi-Agent AI
+- Retrieval-Augmented Generation (RAG)
 
 ---
 
-📂 Project Structure
+## 📂 Project Structure
 
-maintenance-wizard/
-
+```text
+maintenance-wizard-ai/
+│
 ├── agents/
 │   ├── incident_analyzer.py
 │   ├── root_cause_agent.py
 │   ├── risk_agent.py
+│   ├── similar_case_agent.py
 │   ├── rul_agent.py
 │   ├── priority_agent.py
-│   ├── similar_case_agent.py
 │   └── alert_agent.py
-
+│
 ├── rag/
+│   ├── ingest.py
 │   └── retriever.py
-
+│
 ├── data/
-│   ├── maintenance_history/
-│   │   └── history.csv
-│   │
-│   └── sop/
-│       ├── fan_vibration.txt
-│       ├── high_temperature.txt
-│       └── pressure_drop.txt
-
+│   ├── manuals/
+│   ├── sop/
+│   └── maintenance_history/
+│
 ├── app.py
 ├── requirements.txt
 └── README.md
+```
 
 ---
 
-▶️ How to Run
+## 📊 Sample Output
 
-Install Dependencies
+- Failure Probability Prediction
+- Equipment Health Score
+- Root Cause Analysis
+- Maintenance Priority
+- Smart Alerts
+- SOP Recommendations
+- Similar Historical Cases
+- PDF Maintenance Report
+
+---
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/yuvrajjuv/maintenance-wizard-ai.git
+
+cd maintenance-wizard-ai
 
 pip install -r requirements.txt
 
-Start Application
-
 streamlit run app.py
-
-Open Browser
-
-http://localhost:8501
+```
 
 ---
 
-📈 Sample Output
+## 🎯 Use Cases
 
-Input
-
-Motor temperature very high
-
-Output
-
-- Issue: High Temperature
-- Risk Level: Medium
-- Failure Probability: 78%
-- Severity: High
-- RUL: 15 Days
-- Priority: P2 - High
-- Root Cause: Cooling Failure
-- Recommended Action: Cooling System Repair
+- Manufacturing Plants
+- Steel Industry
+- Pumps & Compressors
+- Motors & Fans
+- Industrial Equipment Monitoring
+- Predictive Maintenance Systems
 
 ---
 
-🌟 Key Benefits
+## 🌐 Live Application
 
-- Reduced downtime
-- Lower maintenance costs
-- Faster fault diagnosis
-- Improved equipment reliability
-- Better maintenance planning
-- Explainable AI recommendations
+https://maintenance-wizard-ai.streamlit.app/
 
 ---
 
-🔮 Future Enhancements
-
-- Real-time IoT sensor integration
-- Machine Learning based failure prediction
-- Live dashboard monitoring
-- Cloud deployment
-- Mobile application support
-- Email and SMS alert notifications
-
----
-
-👨‍💻 Developer
+## 👨‍💻 Author
 
 Yuvraj Malviya
-
-B.Tech Graduate (2025)
-
-Project: Maintenance Wizard AI
-
-Developed for: TATA Steel Hackathon
-
----
-
-🏆 Conclusion
-
-Maintenance Wizard AI demonstrates how Multi-Agent AI, Predictive Analytics, and Retrieval-Augmented Generation (RAG) can be combined to build an intelligent predictive maintenance platform that helps industries reduce downtime, improve reliability, and make proactive maintenance decisions.
