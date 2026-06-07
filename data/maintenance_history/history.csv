@@ -1,0 +1,11 @@
+equipment,issue,root_cause,action
+Fan_1,High Vibration,Bearing Wear,Bearing Replacement
+Fan_2,Temperature Rise,Lubrication Failure,Lubrication Performed
+Pump_1,Pressure Drop,Seal Damage,Seal Replacement
+Motor_1,Noise,Shaft Misalignment,Alignment Correction
+Motor_2,High Temperature,Cooling Failure,Cooling System Repair
+Compressor_1,High Temperature,Blocked Air Filter,Filter Replacement
+Pump_2,Leakage,Gasket Failure,Gasket Replacement
+Conveyor_1,Motor Overload,Excess Load,Load Reduction
+Blower_1,High Vibration,Loose Mounting,Mount Tightening
+Boiler_1,Pressure Rise,Valve Malfunction,Valve Replacement

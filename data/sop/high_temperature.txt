@@ -1,0 +1,10 @@
+High Temperature SOP
+
+1. Stop equipment safely
+2. Check cooling system
+3. Inspect air filters
+4. Verify lubrication status
+5. Check motor load
+6. Repair cooling components
+7. Restart equipment
+8. Monitor temperature for 30 minutes

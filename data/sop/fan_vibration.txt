@@ -1,0 +1,8 @@
+High Vibration SOP
+
+1. Stop equipment safely
+2. Inspect bearing housing
+3. Check lubrication levels
+4. Replace damaged bearing
+5. Restart equipment
+6. Perform vibration validation test

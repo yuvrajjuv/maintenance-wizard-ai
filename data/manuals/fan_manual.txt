@@ -1,0 +1,16 @@
+BLAST FURNACE FAN MANUAL
+
+Symptoms:
+- High vibration
+- High temperature
+- Noise
+
+Possible Causes:
+- Bearing wear
+- Shaft misalignment
+- Lubrication failure
+
+Recommended Actions:
+- Inspect bearing
+- Check lubrication
+- Verify shaft alignment
